@@ -1,0 +1,1 @@
+import{E as o,Ja as a,Q as n}from"./chunk-T647LA2C.js";var i=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=o({type:t,selectors:[["app-main-layout"]],decls:1,vars:0,template:function(e,p){e&1&&n(0,"router-outlet")},dependencies:[a],encapsulation:2})};export{i as MainLayoutComponent};
